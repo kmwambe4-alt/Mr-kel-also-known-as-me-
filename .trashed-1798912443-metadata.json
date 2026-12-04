@@ -1,0 +1,6 @@
+{
+  "name": "FlashArb Scout",
+  "description": "Live cross-exchange and triangular crypto arbitrage scanner with net profit after fees, slippage, order-book walk, and a paper-trading agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
